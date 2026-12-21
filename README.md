@@ -37,6 +37,8 @@ The advantages of VRR are:
 2. Reduced latency and variance
 3. No screen tearing: Screen tearing comes from the refresh rate not being synced to the frames being produced, but the dynamic refresh rate is always synced.
 
+[source](https://marco-nett.de/blog/measuring-input-latency-on-linux-x11-vs-wayland-vrr-dxvk/)
+
 <h1 align="left">Input Device</h1>
 
 <h2 align="left">Connectivity</h2>
