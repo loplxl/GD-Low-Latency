@@ -98,7 +98,7 @@ Playbooks are a collection of scripts that modifies Windows to improve performan
 
 Finding a good Playbook is hard without extensive knowledge because of the sheer amount of misinformation going around. The most popular ones such as Atlas and ReviOS do little for performance as they mainly just debloat. Many of those mainly advertised as performance-focused are also quite bad, a few examples to this would be Synergy and FSOS-X as they barely have any sort of research put into them and are known to take from other Playbooks with essentially no thought put into it, leading to terrible support, a plethora of bugs, and in general, a terrible product. Personally, I recommend using ShimmerOS (link below), it is a product of over a year of Chr's extensive research on Windows internals.
 
-But of course, there is no one custom OS which is the best for everyone, we all have our own individual needs, here is a list of some I recommend you to try, last updated 20 / 12 / 2026 (dd / mm / yy): (These are Chr's only recommendations)
+But of course, there is no singular custom OS which is the best for everyone, we all have our own individual needs, here is a list of some I recommend you to try, last updated 20 / 12 / 2026 (dd / mm / yy): (These are Chr's only recommendations)
 
 1. [ShimmerOS](https://github.com/u-chr/ShimmerOS) ([Discord](https://dsc.gg/ShimmerOS))
 2. NovaOS ([OS Discord](https://discord.gg/dAMZWBCYRX)) ([Services Discord](https://discord.gg/novaa))
