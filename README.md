@@ -1,18 +1,11 @@
 <strong><h1 align="center">Geometry Dash Low Latency</h1></strong>
-<p align="center">
- <a href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&theme=dark&legend=top-left" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
-    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
-  </picture>
- </a>
-</p>
+
+<h2 align="center">If this guide is of any use to you, please consider giving the repository a star on GitHub to give us a little reputation boost!</h2>
+<h2 align="center">Feel free to make a pull request to improve the quality of this guide and to suggest other methods!</h2>
+
 This repository is dedicated to lowering latency, with specifics for Geometry Dash, however many of these methods can be applied elsewhere.
 
 There are three sections, [General](#general), [Windows](#windows) and [Linux](#linux). General contains things to know, not necessarily instructions on how to do them.
-
-If this guide is of any use to you, please consider giving the repository a star on GitHub to give us a little reputation boost!
 
 The term **click-to-photon latency** will be used throughout this guide, which refers to the time between your click to when you visually see it. The term **input latency** refers to your input device's latency, not including your monitor or Operating System's role in your **click-to-photon latency**.
 
@@ -339,5 +332,12 @@ Through the use of launch options, you can conveniently backport to older versio
 
 This is done in my `gd.sh` script [here](scripts/gd.sh) which you can run as launch options `/path/to/gd.sh %command%`
 
-<br>
-<h2 align="center">Feel free to make a pull request to improve the quality of this guide and to suggest other methods!</h2>
+<p align="center">
+ <a href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
+  </picture>
+ </a>
+</p>
