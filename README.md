@@ -1,13 +1,13 @@
 <strong><h1 align="center">Geometry Dash Low Latency</h1></strong>
-
-<a href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
- <picture align="center">
-   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&theme=dark&legend=top-left" />
-   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
-   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
- </picture>
-</a>
-
+<p align="center">
+ <a href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&theme=dark&legend=top-left" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
+    <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
+  </picture>
+ </a>
+</p>
 This repository is dedicated to lowering latency, with specifics for Geometry Dash, however many of these methods can be applied elsewhere.
 
 There are three sections, [General](#general), [Windows](#windows) and [Linux](#linux). General contains things to know, not necessarily instructions on how to do them.
