@@ -1,6 +1,6 @@
 <strong><h1 align="center">Geometry Dash Low Latency</h1></strong>
 
-<a href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
+<a align="center" href="[https://www.star-history.com/?repos=snytex%2FAutoDeafen-Linux&type=date&legend=top-left](https://www.star-history.com/?repos=loplxl%2FGD-Low-Latency&type=date&legend=top-left)">
  <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&theme=dark&legend=top-left" />
    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=loplxl/GD-Low-Latency&type=date&legend=top-left" />
