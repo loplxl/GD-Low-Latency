@@ -55,7 +55,9 @@ Switch type is one of the most important factors in an input device. In today's 
 
 <h2 align="left">Magnetic Switch Choice</h2>
 
-The [Wooting Switch & Soundtest Database](https://library.wooting.io/225eb39179848072869fdddc3b9ae808) is a very good database for comparing magnetic switches (note that I think there is a typo in the Leobog Emperor switches, no way they have 3.4 gf bottom force). For Geometry Dash, the order of importance in a magnetic switch are in my opinion:
+The [Wooting Switch & Soundtest Database](https://library.wooting.io/225eb39179848072869fdddc3b9ae808) is a very good database for comparing magnetic switches. (note that I think there is a typo in the Leobog Emperor switches, no way they have 3.4 gf bottom force).
+Additionally, [EyeJokerDB](https://eyejokerdb.com/en/benchmarks/keyboard-switch) has a keyboard switch section which seems promising, but it is not as extensive as Wooting's yet on the quantity.
+For Geometry Dash, the order of importance in a magnetic switch are in my opinion:
 
 1. Bottom Force (gf)
 2. Bottom Wobble
