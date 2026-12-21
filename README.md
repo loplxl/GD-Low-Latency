@@ -92,13 +92,13 @@ You should check what plate your keyboard comes with before purchase; on my Woot
 
 <strong><h1 align="center">Windows</h1></strong>
 
-Rather than listing everything for Windows (there is a LOT), I would rather point you towards using a custom OS
+Rather than listing everything you could do for Windows (there is a LOT), I would rather point you towards Ameliorated Playbooks.
 
-Custom OS customise Windows' settings (lots of hidden ones), in this case in favour of performance. Usually, they are distributed through playbooks, which are essentially just massive scripts, they are ran through [Ameliorated](https://amelabs.net/). Playbooks can contain any file, and you can extract them to view their source by extracting them with 7Zip using password `malte` (all Playbooks use this password).
+Playbooks are a collection of scripts that modifies Windows to improve performance, privacy and quality of life and are ran through [Ameliorated](https://amelabs.net/). Playbooks are open source and you can extract them to inspect their contents by extracting them via 7-Zip using the password `malte` (the same for all Playbooks).
 
-Generally, it is hard to research and find good custom OS' as the most popular ones like Atlas or ReviOS don't do as much as they could, or are not for performance. The ones that are popular for performance are usually quite bad, notably Synergy and FSOS (FrameSync Labs) are completely terrible as they just steal from other custom OS with no research actually being done, leading to terrible support and a worse product. In FrameSync Labs' case, they are popular for FSOS and sell other services which are way too expensive and not worth it at all. Personally, I recommend using ShimmerOS (link below), it is a product of a year of Chr's focus on custom OS, maintaining performance, privacy and stability which is quite sparse in the custom OS scene; it is also not bad for security if you don't disable Mitigations, but it doesn't do anything to make security better.
+Finding a good Playbook is hard without extensive knowledge because the sheer amount of misinformation going around. The most popular ones such as Atlas and ReviOS do little for performance as they mainly just debloat. Many of those mainly advertised as performance-focused are also quite bad, a few examples to this would be Synergy and FSOS-X as they barely have any sort of research put into them and are known to take from other Playbooks with essentially no thought put into it, leading to terrible support, a plethora of bugs, and in general, a terrible product. Personally, I recommend using ShimmerOS (link below), it is a product of over a year of Chr's extensive research on Windows internals.
 
-But as usual, there is not one custom OS which is the best for everyone, we all have our own individual needs, here is a list of some I recommend you to try, last updated 20 / 12 / 2026 (dd / mm / yy): (These are Chr's only recommendations from a year of research into custom OS)
+But of course, there is no one custom OS which is the best for everyone, we all have our own individual needs, here is a list of some I recommend you to try, last updated 20 / 12 / 2026 (dd / mm / yy): (These are Chr's only recommendations)
 
 1. [ShimmerOS](https://github.com/u-chr/ShimmerOS) ([Discord](https://dsc.gg/ShimmerOS))
 2. NovaOS ([OS Discord](https://discord.gg/dAMZWBCYRX)) ([Services Discord](https://discord.gg/novaa))
