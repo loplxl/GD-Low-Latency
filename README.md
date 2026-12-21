@@ -2,7 +2,7 @@
 
 This repository is dedicated to lowering latency, with specifics for Geometry Dash, however many of these methods can be applied elsewhere.
 
-There are three sections, General, Windows and Linux. General contains things to know, not necessarily instructions on how to do them.
+There are three sections, [General](#general), [Windows](#windows) and [Linux](#linux). General contains things to know, not necessarily instructions on how to do them.
 
 The term **click-to-photon latency** will be used throughout this guide, which refers to the time between your click to when you visually see it. The term **input latency** refers to your input device's latency, not including your monitor or Operating System's role in your **click-to-photon latency**.
 
