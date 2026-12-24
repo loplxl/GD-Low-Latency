@@ -80,9 +80,7 @@ Your magnetic switch input device should have software for configuration. The im
 
 For the actuation point and rapid trigger settings, the best way to go about setting them is to put them as low as they can go while still being stable. They will take time to get used to and that's normal. Think about it like this, if you had 1 second of delay, you would have to consciously click 1 second early to account for the delay, so the minimal time between your finger hitting the key, and the key being considered pressed down is the best.
 
-Polling rate is interesting, you have likely set it to the highest value without second thought because fast keyboard = good. However, depending on how high it goes, and your options, I would recommend reconsidering.
-
-8000hz is very unnecessary and for most keyboards, adds extra variance. For a general rule of thumb, as of writing this you should set your polling rate as high as it goes with a ceiling of 4000. But for some keyboards, example, the Wooting 80HE, it's either 8000hz, or 1600hz, at this point, setting it to 1600hz would likely interfere more than having any positive impact, so I still choose 8000hz.
+Polling rate is interesting, you have likely set it to the highest value without second thought because fast keyboard = good. However, depending on how high it goes; and your options, I would recommend reconsidering. 8000hz is very unnecessary and for most keyboards, adds extra variance. For a general rule of thumb, as of writing this you should set your polling rate as high as it goes with a ceiling of 4000. But for some keyboards, example, the Wooting 80HE, it's either 8000hz, or 1600hz, at this point, setting it to 1600hz would likely interfere more than having any positive impact, so I still choose 8000hz.
 
 <h2 align="left">Keyboard Plate (for magnetic keyboards)</h2>
 
