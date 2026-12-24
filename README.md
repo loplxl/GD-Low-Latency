@@ -1,8 +1,11 @@
 <strong><h1 align="center">Geometry Dash Low Latency</h1></strong>
 
-<h2 align="center">If this guide is of any use to you, please consider giving the repository a star on GitHub to give us a little reputation boost!</h2>
-<h2 align="center">Feel free to make a pull request to improve the quality of this guide and to suggest other methods!</h2>
-<strong><h1 align="center">Contributors</h1></strong>
+<h2 align="center">If this guide is of any use to you, please consider giving the repository a star on GitHub to give us a little reputation boost! Feel free to make a pull request to improve the quality of this guide and to suggest any improvements!</h2>
+
+<strong><h1 align="center">Disclaimer</h1></strong>
+<h2 align="center">This is a community project, this guide is made from knowledge the contributors happened to have, we do not have any specialised hardware to test the validity of these claims; they are generally true and we would never put something to misguide you.</h2>
+
+<strong><h1 align="center">Contributors (much love)</h1></strong>
 <p align="center">
     <a href="https://github.com/loplxl/GD-Low-Latency/graphs/contributors">
       <img src="https://contrib.rocks/image?repo=loplxl/GD-Low-Latency" />
