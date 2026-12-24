@@ -2,6 +2,12 @@
 
 <h2 align="center">If this guide is of any use to you, please consider giving the repository a star on GitHub to give us a little reputation boost!</h2>
 <h2 align="center">Feel free to make a pull request to improve the quality of this guide and to suggest other methods!</h2>
+<strong><h1 align="center">Contributors</h1></strong>
+<p align="center">
+    <a href="https://github.com/loplxl/GD-Low-Latency/graphs/contributors">
+      <img src="https://contrib.rocks/image?repo=loplxl/GD-Low-Latency" />
+    </a>
+</p>
 
 This repository is dedicated to lowering latency, with specifics for Geometry Dash, however many of these methods can be applied elsewhere.
 
