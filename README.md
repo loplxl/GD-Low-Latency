@@ -25,16 +25,14 @@ Other mods exist such as Superb Input Precision, but most of these mods aren't a
 
 Variable Refresh Rate (VRR)'s name can vary, G-Sync on NVIDIA GPU, FreeSync on AMD GPU and generally, Adaptive Sync.
 
-VRR can reduce click-to-photon latency by standardising when frames are displayed. V-Sync waits for frames and without any syncing, your monitor just displays whatever it gets when it can, which increases variance of click-to-photon latency.
+VRR can reduce click-to-photon latency by standardising when frames are displayed. V-Sync waits for frames and without any syncing, your monitor just displays whatever it gets when it can, which increases click-to-photon latency.
 
 VRR instead changes your refresh rate dynamically dependent on when your GPU produces frames to use, which can reduce click-to-photon latency and click-to-photon latency variance by quite a decent amount. This requires you to set your FPS to an achievable, consistent value which is a multiple of your monitor's refresh rate; there is no need to set it above your monitors refresh rate.
-
-VRR in my experience works best with Frame Extrapolation, but it may be different for you.
 
 The advantages of VRR are:
 
 1. Reduced power consumption: You don't have to set your max FPS extremely high to reduce tearing, instead you set it to your monitor's refresh rate.
-2. Reduced latency and variance
+2. Reduced click-to-photon latency variance
 3. No screen tearing: Screen tearing comes from the refresh rate not being synced to the frames being produced, but the dynamic refresh rate is always synced.
 
 [source](https://marco-nett.de/blog/measuring-input-latency-on-linux-x11-vs-wayland-vrr-dxvk/)
